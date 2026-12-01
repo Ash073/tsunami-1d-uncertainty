@@ -85,26 +85,32 @@ The current study varies three synthetic bathymetric parameters:
 
 These ranges are development assumptions, not observational uncertainty bounds.
 
-## Numerical model
+
+## Numerical Model
 
 The solver is based on the nonlinear shallow-water equations in conservative form:
 
-\[
+$$
 H_t + (Hu)_x = 0
-\]
+$$
 
-\[
-(Hu)_t + \left(Hu^2 + \frac{1}{2}gH^2\right)_x = -gHb_x
-\]
+$$
+(Hu)_t +
+\left(
+Hu^2 + \frac{1}{2}gH^2
+\right)_x
+= -gH b_x
+$$
 
 where:
 
-- \(H=h+\eta\) is total water depth,
-- \(u\) is depth-averaged velocity,
-- \(h\) is still-water depth,
-- \(\eta\) is free-surface elevation,
-- \(b(x)\) is bed elevation,
-- \(g\) is gravitational acceleration.
+- $H = h + \eta$ is the total water depth,
+- $u$ is the depth-averaged velocity,
+- $h$ is the still-water depth,
+- $\eta$ is the free-surface elevation,
+- $b(x)$ is the bed elevation,
+- $g$ is gravitational acceleration.
+
 
 The current numerical implementation uses:
 
